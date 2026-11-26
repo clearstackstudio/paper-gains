@@ -1,22 +1,14 @@
 {
- "generated": "2026-11-25T05:39:34.175557+00:00",
+ "generated": "2026-11-26T05:39:32.955819+00:00",
  "disclaimer": "Delayed/indicative data for education only. Not financial advice.",
  "indices": [
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7201.09,
-   "change": -36.08,
-   "changePct": -0.5,
+   "price": 7182.78,
+   "change": -18.31,
+   "changePct": -0.25,
    "history": [
-    {
-     "date": "2025-11-25",
-     "close": 6765.88,
-     "open": 6697.03,
-     "high": 6776.4,
-     "low": 6659.98,
-     "volume": 5003330000
-    },
     {
      "date": "2025-11-26",
      "close": 6812.61,
@@ -2016,24 +2008,24 @@
      "high": 7223.95,
      "low": 7138.93,
      "volume": 5244060000
+    },
+    {
+     "date": "2026-11-25",
+     "close": 7182.78,
+     "open": 7060.33,
+     "high": 7199.31,
+     "low": 6970.11,
+     "volume": 5520150000
     }
    ]
   },
   {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 23733.54,
-   "change": -356.02,
-   "changePct": -1.48,
+   "price": 23585.8,
+   "change": -147.74,
+   "changePct": -0.62,
    "history": [
-    {
-     "date": "2025-11-25",
-     "close": 23025.59,
-     "open": 22802.85,
-     "high": 23070.09,
-     "low": 22587.11,
-     "volume": 8498500000
-    },
     {
      "date": "2025-11-26",
      "close": 23214.69,
@@ -4033,24 +4025,24 @@
      "high": 23884.74,
      "low": 23455.84,
      "volume": 9222160000
+    },
+    {
+     "date": "2026-11-25",
+     "close": 23585.8,
+     "open": 22948.48,
+     "high": 23627.45,
+     "low": 22632.4,
+     "volume": 11362660000
     }
    ]
   },
   {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 50018.7,
-   "change": 423.39,
-   "changePct": 0.85,
+   "price": 50182.95,
+   "change": 164.25,
+   "changePct": 0.33,
    "history": [
-    {
-     "date": "2025-11-25",
-     "close": 47112.45,
-     "open": 46482.36,
-     "high": 47182.9,
-     "low": 46341.35,
-     "volume": 648860000
-    },
     {
      "date": "2025-11-26",
      "close": 47427.12,
@@ -6050,6 +6042,14 @@
      "high": 50075.12,
      "low": 49294.49,
      "volume": 712700000
+    },
+    {
+     "date": "2026-11-25",
+     "close": 50182.95,
+     "open": 49469.86,
+     "high": 50395.24,
+     "low": 48913.74,
+     "volume": 754710000
     }
    ]
   }
