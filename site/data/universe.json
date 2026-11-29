@@ -1,22 +1,14 @@
 {
- "generated": "2026-11-27T06:39:32.878127+00:00",
+ "generated": "2026-11-29T06:39:36.292969+00:00",
  "disclaimer": "Delayed/indicative data for education only. Not financial advice.",
  "stocks": [
   {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 355.58,
-   "change": 1.51,
-   "changePct": 0.43,
+   "price": 358.54,
+   "change": 2.96,
+   "changePct": 0.83,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 276.59,
-     "open": 276.96,
-     "high": 279.53,
-     "low": 276.63,
-     "volume": 33431400
-    },
     {
      "date": "2025-11-28",
      "close": 277.88,
@@ -131,7 +123,7 @@
     },
     {
      "date": "2025-12-18",
-     "close": 271.24,
+     "close": 271.25,
      "open": 273.61,
      "high": 273.63,
      "low": 266.95,
@@ -2016,32 +2008,32 @@
      "high": 356.75,
      "low": 345.13,
      "volume": 54285300
+    },
+    {
+     "date": "2026-11-27",
+     "close": 358.54,
+     "open": 358.21,
+     "high": 359.5,
+     "low": 355.64,
+     "volume": 22683900
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.091,
+    "cmf20": -0.067,
     "obvTrend": "rising",
-    "obvVsAvgPct": 0.9,
-    "volRatio": 1.05,
+    "obvVsAvgPct": 5.9,
+    "volRatio": 0.45,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 489.93,
-   "change": -6.2,
-   "changePct": -1.25,
+   "price": 492.85,
+   "change": 2.92,
+   "changePct": 0.6,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 481.51,
-     "open": 486.31,
-     "high": 488.31,
-     "low": 481.2,
-     "volume": 25709100
-    },
     {
      "date": "2025-11-28",
      "close": 487.97,
@@ -4041,32 +4033,32 @@
      "high": 493.44,
      "low": 477.39,
      "volume": 26759500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 492.85,
+     "open": 499.76,
+     "high": 500.47,
+     "low": 488.83,
+     "volume": 12489400
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.267,
+    "cmf20": -0.277,
     "obvTrend": "falling",
-    "obvVsAvgPct": -49.5,
-    "volRatio": 0.87,
+    "obvVsAvgPct": -41.1,
+    "volRatio": 0.43,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 149.3,
-   "change": -6.08,
-   "changePct": -3.91,
+   "price": 150.49,
+   "change": 1.19,
+   "changePct": 0.8,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 179.83,
-     "open": 181.63,
-     "high": 182.91,
-     "low": 178.24,
-     "volume": 183852000
-    },
     {
      "date": "2025-11-28",
      "close": 176.58,
@@ -6066,32 +6058,32 @@
      "high": 150.37,
      "low": 141.17,
      "volume": 366571900
+    },
+    {
+     "date": "2026-11-27",
+     "close": 150.49,
+     "open": 151.9,
+     "high": 151.98,
+     "low": 145.39,
+     "volume": 185759600
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.128,
+    "cmf20": -0.111,
     "obvTrend": "falling",
-    "obvVsAvgPct": -249.6,
-    "volRatio": 1.04,
+    "obvVsAvgPct": -191.9,
+    "volRatio": 0.52,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
-   "price": 244.43,
-   "change": -7.86,
-   "changePct": -3.12,
+   "price": 254.12,
+   "change": 9.69,
+   "changePct": 3.96,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 229.16,
-     "open": 230.74,
-     "high": 231.75,
-     "low": 228.77,
-     "volume": 38497900
-    },
     {
      "date": "2025-11-28",
      "close": 233.22,
@@ -8091,32 +8083,32 @@
      "high": 246.56,
      "low": 235.96,
      "volume": 62479500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 254.12,
+     "open": 250.45,
+     "high": 255.28,
+     "low": 248.45,
+     "volume": 27263100
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.205,
+    "cmf20": -0.17,
     "obvTrend": "falling",
-    "obvVsAvgPct": -41.0,
-    "volRatio": 1.13,
+    "obvVsAvgPct": -32.1,
+    "volRatio": 0.52,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "META",
    "name": "Meta",
-   "price": 609.89,
-   "change": 20.07,
-   "changePct": 3.4,
+   "price": 628.96,
+   "change": 19.07,
+   "changePct": 3.13,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 631.47,
-     "open": 637.69,
-     "high": 638.36,
-     "low": 631.63,
-     "volume": 15209500
-    },
     {
      "date": "2025-11-28",
      "close": 645.76,
@@ -10116,32 +10108,32 @@
      "high": 611.06,
      "low": 567.75,
      "volume": 18668200
+    },
+    {
+     "date": "2026-11-27",
+     "close": 628.96,
+     "open": 628.39,
+     "high": 636.62,
+     "low": 620.8,
+     "volume": 11143500
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.194,
+    "cmf20": -0.192,
     "obvTrend": "falling",
-    "obvVsAvgPct": -1167.9,
-    "volRatio": 1.02,
+    "obvVsAvgPct": -57.3,
+    "volRatio": 0.64,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
-   "price": 273.1,
-   "change": -5.95,
-   "changePct": -2.13,
+   "price": 274.96,
+   "change": 1.86,
+   "changePct": 0.68,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 319.12,
-     "open": 320.68,
-     "high": 324.5,
-     "low": 316.79,
-     "volume": 51373400
-    },
     {
      "date": "2025-11-28",
      "close": 319.35,
@@ -12141,32 +12133,32 @@
      "high": 273.62,
      "low": 262.73,
      "volume": 41283700
+    },
+    {
+     "date": "2026-11-27",
+     "close": 274.96,
+     "open": 279.14,
+     "high": 279.58,
+     "low": 270.03,
+     "volume": 22623000
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.289,
+    "cmf20": -0.308,
     "obvTrend": "falling",
-    "obvVsAvgPct": -20.6,
-    "volRatio": 0.91,
+    "obvVsAvgPct": -14.5,
+    "volRatio": 0.57,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
-   "price": 380.14,
-   "change": -4.54,
-   "changePct": -1.18,
+   "price": 400.0,
+   "change": 19.86,
+   "changePct": 5.22,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 426.58,
-     "open": 423.95,
-     "high": 426.94,
-     "low": 416.89,
-     "volume": 63463000
-    },
     {
      "date": "2025-11-28",
      "close": 430.17,
@@ -14166,32 +14158,32 @@
      "high": 383.73,
      "low": 357.64,
      "volume": 34915800
+    },
+    {
+     "date": "2026-11-27",
+     "close": 400.0,
+     "open": 391.34,
+     "high": 401.18,
+     "low": 384.66,
+     "volume": 26634600
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.033,
+    "cmf20": 0.004,
     "obvTrend": "falling",
-    "obvVsAvgPct": -35.6,
-    "volRatio": 0.98,
+    "obvVsAvgPct": -19.2,
+    "volRatio": 0.74,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
-   "price": 300.86,
-   "change": -0.22,
-   "changePct": -0.07,
+   "price": 312.34,
+   "change": 11.48,
+   "changePct": 3.82,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 394.64,
-     "open": 385.55,
-     "high": 399.87,
-     "low": 383.26,
-     "volume": 28693000
-    },
     {
      "date": "2025-11-28",
      "close": 399.99,
@@ -16191,32 +16183,32 @@
      "high": 301.27,
      "low": 278.0,
      "volume": 34349500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 312.34,
+     "open": 305.21,
+     "high": 313.13,
+     "low": 304.75,
+     "volume": 17092000
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.119,
+    "cmf20": -0.115,
     "obvTrend": "falling",
-    "obvVsAvgPct": -303.8,
-    "volRatio": 1.06,
+    "obvVsAvgPct": -73.5,
+    "volRatio": 0.53,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "BRK-B",
    "name": "Berkshire Hathaway",
-   "price": 579.32,
-   "change": 2.11,
-   "changePct": 0.37,
+   "price": 580.79,
+   "change": 1.47,
+   "changePct": 0.25,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 511.23,
-     "open": 509.25,
-     "high": 512.7,
-     "low": 507.65,
-     "volume": 3686700
-    },
     {
      "date": "2025-11-28",
      "close": 513.81,
@@ -18216,32 +18208,32 @@
      "high": 581.47,
      "low": 573.28,
      "volume": 4316700
+    },
+    {
+     "date": "2026-11-27",
+     "close": 580.79,
+     "open": 580.48,
+     "high": 583.73,
+     "low": 579.5,
+     "volume": 2484400
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.043,
+    "cmf20": 0.072,
     "obvTrend": "rising",
-    "obvVsAvgPct": 66.4,
-    "volRatio": 0.8,
+    "obvVsAvgPct": 75.3,
+    "volRatio": 0.47,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "JPM",
    "name": "JPMorgan Chase",
-   "price": 316.74,
-   "change": -0.36,
-   "changePct": -0.11,
+   "price": 322.96,
+   "change": 6.22,
+   "changePct": 1.96,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 301.83,
-     "open": 305.0,
-     "high": 308.53,
-     "low": 303.2,
-     "volume": 7910900
-    },
     {
      "date": "2025-11-28",
      "close": 307.16,
@@ -20241,32 +20233,32 @@
      "high": 318.41,
      "low": 309.49,
      "volume": 7635600
+    },
+    {
+     "date": "2026-11-27",
+     "close": 322.96,
+     "open": 321.95,
+     "high": 324.99,
+     "low": 321.37,
+     "volume": 3540200
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.282,
+    "cmf20": -0.279,
     "obvTrend": "falling",
-    "obvVsAvgPct": -15.0,
-    "volRatio": 1.03,
+    "obvVsAvgPct": -12.1,
+    "volRatio": 0.49,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "V",
    "name": "Visa",
-   "price": 424.39,
-   "change": 7.61,
-   "changePct": 1.83,
+   "price": 429.56,
+   "change": 5.17,
+   "changePct": 1.22,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 331.18,
-     "open": 334.53,
-     "high": 335.71,
-     "low": 333.06,
-     "volume": 4309900
-    },
     {
      "date": "2025-11-28",
      "close": 331.83,
@@ -22266,32 +22258,32 @@
      "high": 426.67,
      "low": 413.47,
      "volume": 6591500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 429.56,
+     "open": 423.75,
+     "high": 432.01,
+     "low": 423.02,
+     "volume": 3689500
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.043,
+    "cmf20": -0.057,
     "obvTrend": "rising",
-    "obvVsAvgPct": 12.2,
-    "volRatio": 0.9,
+    "obvVsAvgPct": 20.9,
+    "volRatio": 0.51,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "XOM",
    "name": "Exxon Mobil",
-   "price": 158.08,
-   "change": -0.15,
-   "changePct": -0.09,
+   "price": 160.18,
+   "change": 2.1,
+   "changePct": 1.33,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 111.81,
-     "open": 114.41,
-     "high": 115.74,
-     "low": 114.31,
-     "volume": 11650600
-    },
     {
      "date": "2025-11-28",
      "close": 112.93,
@@ -24291,32 +24283,32 @@
      "high": 159.7,
      "low": 156.83,
      "volume": 21532400
+    },
+    {
+     "date": "2026-11-27",
+     "close": 160.18,
+     "open": 159.77,
+     "high": 161.25,
+     "low": 159.59,
+     "volume": 8469400
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.545,
+    "cmf20": -0.546,
     "obvTrend": "falling",
-    "obvVsAvgPct": -5.2,
-    "volRatio": 1.39,
+    "obvVsAvgPct": -3.3,
+    "volRatio": 0.55,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "UNH",
    "name": "UnitedHealth",
-   "price": 346.19,
-   "change": 4.31,
-   "changePct": 1.26,
+   "price": 351.41,
+   "change": 5.22,
+   "changePct": 1.51,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 321.16,
-     "open": 326.59,
-     "high": 335.19,
-     "low": 325.89,
-     "volume": 5504200
-    },
     {
      "date": "2025-11-28",
      "close": 321.22,
@@ -26316,32 +26308,32 @@
      "high": 348.04,
      "low": 334.8,
      "volume": 6592600
+    },
+    {
+     "date": "2026-11-27",
+     "close": 351.41,
+     "open": 350.5,
+     "high": 353.56,
+     "low": 349.0,
+     "volume": 3054100
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.024,
+    "cmf20": -0.03,
     "obvTrend": "falling",
-    "obvVsAvgPct": -29.7,
-    "volRatio": 0.87,
+    "obvVsAvgPct": -18.7,
+    "volRatio": 0.4,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "MA",
    "name": "Mastercard",
-   "price": 659.97,
-   "change": 12.53,
-   "changePct": 1.94,
+   "price": 666.96,
+   "change": 6.99,
+   "changePct": 1.06,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 541.45,
-     "open": 548.48,
-     "high": 548.67,
-     "low": 544.17,
-     "volume": 2185300
-    },
     {
      "date": "2025-11-28",
      "close": 547.01,
@@ -28341,32 +28333,32 @@
      "high": 663.07,
      "low": 639.19,
      "volume": 3544000
+    },
+    {
+     "date": "2026-11-27",
+     "close": 666.96,
+     "open": 660.0,
+     "high": 669.26,
+     "low": 660.0,
+     "volume": 1668400
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.058,
+    "cmf20": 0.036,
     "obvTrend": "rising",
-    "obvVsAvgPct": 6.2,
-    "volRatio": 1.08,
+    "obvVsAvgPct": 9.0,
+    "volRatio": 0.53,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "COST",
    "name": "Costco",
-   "price": 1086.81,
-   "change": -4.9,
-   "changePct": -0.45,
+   "price": 1097.81,
+   "change": 11.0,
+   "changePct": 1.01,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 878.26,
-     "open": 896.02,
-     "high": 912.0,
-     "low": 895.62,
-     "volume": 1936200
-    },
     {
      "date": "2025-11-28",
      "close": 883.42,
@@ -29057,7 +29049,7 @@
     },
     {
      "date": "2026-04-06",
-     "close": 986.26,
+     "close": 986.25,
      "open": 1014.96,
      "high": 1020.69,
      "low": 1004.01,
@@ -30366,32 +30358,32 @@
      "high": 1098.0,
      "low": 1086.25,
      "volume": 2701700
+    },
+    {
+     "date": "2026-11-27",
+     "close": 1097.81,
+     "open": 1086.04,
+     "high": 1101.3,
+     "low": 1086.04,
+     "volume": 1367000
     }
    ],
    "moneyFlow": {
     "cmf20": -1.0,
     "obvTrend": "rising",
-    "obvVsAvgPct": 28.2,
-    "volRatio": 1.01,
+    "obvVsAvgPct": 43.2,
+    "volRatio": 0.52,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "HD",
    "name": "Home Depot",
-   "price": 361.26,
-   "change": 7.57,
-   "changePct": 2.14,
+   "price": 362.15,
+   "change": 0.89,
+   "changePct": 0.25,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 345.68,
-     "open": 350.26,
-     "high": 357.33,
-     "low": 349.0,
-     "volume": 4517300
-    },
     {
      "date": "2025-11-28",
      "close": 347.09,
@@ -32391,32 +32383,32 @@
      "high": 363.65,
      "low": 350.7,
      "volume": 7228700
+    },
+    {
+     "date": "2026-11-27",
+     "close": 362.15,
+     "open": 360.0,
+     "high": 362.5,
+     "low": 358.1,
+     "volume": 3194600
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.169,
+    "cmf20": 0.158,
     "obvTrend": "rising",
-    "obvVsAvgPct": 37.7,
-    "volRatio": 1.35,
+    "obvVsAvgPct": 47.7,
+    "volRatio": 0.6,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "PG",
    "name": "Procter & Gamble",
-   "price": 173.23,
-   "change": 0.76,
-   "changePct": 0.44,
+   "price": 172.86,
+   "change": -0.37,
+   "changePct": -0.21,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 144.07,
-     "open": 147.92,
-     "high": 148.97,
-     "low": 147.61,
-     "volume": 9238500
-    },
     {
      "date": "2025-11-28",
      "close": 143.98,
@@ -34416,32 +34408,32 @@
      "high": 174.56,
      "low": 172.54,
      "volume": 9892500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 172.86,
+     "open": 171.77,
+     "high": 173.31,
+     "low": 171.4,
+     "volume": 4865300
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.013,
+    "cmf20": -0.026,
     "obvTrend": "rising",
-    "obvVsAvgPct": 29.2,
-    "volRatio": 0.99,
+    "obvVsAvgPct": 21.2,
+    "volRatio": 0.49,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "NFLX",
    "name": "Netflix",
-   "price": 59.41,
-   "change": 0.54,
-   "changePct": 0.92,
+   "price": 60.93,
+   "change": 1.52,
+   "changePct": 2.56,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 106.14,
-     "open": 105.74,
-     "high": 106.95,
-     "low": 105.22,
-     "volume": 27951000
-    },
     {
      "date": "2025-11-28",
      "close": 107.58,
@@ -36441,32 +36433,32 @@
      "high": 59.57,
      "low": 57.03,
      "volume": 45756500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 60.93,
+     "open": 59.98,
+     "high": 61.12,
+     "low": 59.98,
+     "volume": 21680700
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.1,
-    "obvTrend": "falling",
-    "obvVsAvgPct": -1.0,
-    "volRatio": 1.13,
+    "cmf20": -0.09,
+    "obvTrend": "flat",
+    "obvVsAvgPct": 0.5,
+    "volRatio": 0.55,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "CRM",
    "name": "Salesforce",
-   "price": 197.21,
-   "change": 3.95,
-   "changePct": 2.04,
+   "price": 198.21,
+   "change": 1.0,
+   "changePct": 0.51,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 226.23,
-     "open": 230.51,
-     "high": 232.82,
-     "low": 226.0,
-     "volume": 8506600
-    },
     {
      "date": "2025-11-28",
      "close": 228.6,
@@ -38466,32 +38458,32 @@
      "high": 199.63,
      "low": 188.2,
      "volume": 6734500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 198.21,
+     "open": 197.53,
+     "high": 200.39,
+     "low": 196.65,
+     "volume": 2515300
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.113,
+    "cmf20": -0.137,
     "obvTrend": "falling",
-    "obvVsAvgPct": -6.4,
-    "volRatio": 0.92,
+    "obvVsAvgPct": -4.2,
+    "volRatio": 0.35,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "AMD",
    "name": "AMD",
-   "price": 406.03,
-   "change": -7.24,
-   "changePct": -1.75,
+   "price": 424.54,
+   "change": 18.51,
+   "changePct": 4.56,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 214.24,
-     "open": 210.05,
-     "high": 215.59,
-     "low": 207.0,
-     "volume": 43270200
-    },
     {
      "date": "2025-11-28",
      "close": 217.53,
@@ -40491,32 +40483,32 @@
      "high": 407.77,
      "low": 370.4,
      "volume": 51632000
+    },
+    {
+     "date": "2026-11-27",
+     "close": 424.54,
+     "open": 420.27,
+     "high": 426.88,
+     "low": 398.59,
+     "volume": 22329200
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.099,
+    "cmf20": -0.075,
     "obvTrend": "falling",
-    "obvVsAvgPct": -11.1,
-    "volRatio": 1.1,
+    "obvVsAvgPct": -8.8,
+    "volRatio": 0.47,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "DIS",
    "name": "Disney",
-   "price": 125.6,
-   "change": 3.09,
-   "changePct": 2.52,
+   "price": 127.24,
+   "change": 1.64,
+   "changePct": 1.31,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 101.95,
-     "open": 103.32,
-     "high": 104.25,
-     "low": 102.88,
-     "volume": 10130200
-    },
     {
      "date": "2025-11-28",
      "close": 102.98,
@@ -42516,32 +42508,32 @@
      "high": 126.28,
      "low": 120.97,
      "volume": 16355200
+    },
+    {
+     "date": "2026-11-27",
+     "close": 127.24,
+     "open": 125.45,
+     "high": 127.48,
+     "low": 125.45,
+     "volume": 6928500
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.143,
+    "cmf20": 0.144,
     "obvTrend": "rising",
-    "obvVsAvgPct": 35.4,
-    "volRatio": 1.52,
-    "unusualVolume": true,
-    "asOf": "2026-11-25"
+    "obvVsAvgPct": 42.7,
+    "volRatio": 0.64,
+    "unusualVolume": false,
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "KO",
    "name": "Coca-Cola",
-   "price": 97.59,
-   "change": -0.03,
-   "changePct": -0.03,
+   "price": 97.4,
+   "change": -0.19,
+   "changePct": -0.19,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 70.99,
-     "open": 72.6,
-     "high": 73.09,
-     "low": 72.39,
-     "volume": 11795100
-    },
     {
      "date": "2025-11-28",
      "close": 71.23,
@@ -44541,32 +44533,32 @@
      "high": 98.78,
      "low": 97.49,
      "volume": 24905500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 97.4,
+     "open": 96.79,
+     "high": 97.81,
+     "low": 96.5,
+     "volume": 9315100
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.061,
+    "cmf20": 0.055,
     "obvTrend": "falling",
-    "obvVsAvgPct": -9.5,
-    "volRatio": 1.21,
+    "obvVsAvgPct": -13.6,
+    "volRatio": 0.46,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "ABBV",
    "name": "AbbVie",
-   "price": 294.48,
-   "change": -5.8,
-   "changePct": -1.93,
+   "price": 291.88,
+   "change": -2.6,
+   "changePct": -0.88,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 221.04,
-     "open": 232.04,
-     "high": 232.48,
-     "low": 226.64,
-     "volume": 5920800
-    },
     {
      "date": "2025-11-28",
      "close": 221.08,
@@ -46566,32 +46558,32 @@
      "high": 302.98,
      "low": 293.65,
      "volume": 6163300
+    },
+    {
+     "date": "2026-11-27",
+     "close": 291.88,
+     "open": 292.33,
+     "high": 293.23,
+     "low": 289.49,
+     "volume": 4160800
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.062,
-    "obvTrend": "rising",
-    "obvVsAvgPct": 3.2,
-    "volRatio": 1.08,
+    "cmf20": -0.059,
+    "obvTrend": "falling",
+    "obvVsAvgPct": -0.8,
+    "volRatio": 0.73,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "PFE",
    "name": "Pfizer",
-   "price": 28.46,
-   "change": 0.0,
-   "changePct": 0.0,
+   "price": 28.52,
+   "change": 0.06,
+   "changePct": 0.21,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 24.1,
-     "open": 25.7,
-     "high": 25.81,
-     "low": 25.58,
-     "volume": 33461000
-    },
     {
      "date": "2025-11-28",
      "close": 24.12,
@@ -48591,32 +48583,32 @@
      "high": 28.67,
      "low": 28.09,
      "volume": 27143400
+    },
+    {
+     "date": "2026-11-27",
+     "close": 28.52,
+     "open": 28.41,
+     "high": 28.59,
+     "low": 28.33,
+     "volume": 11151900
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.485,
+    "cmf20": -0.432,
     "obvTrend": "falling",
-    "obvVsAvgPct": -30.5,
-    "volRatio": 0.71,
+    "obvVsAvgPct": -27.8,
+    "volRatio": 0.3,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "MRK",
    "name": "Merck",
-   "price": 140.29,
-   "change": -1.28,
-   "changePct": -0.9,
+   "price": 141.32,
+   "change": 1.03,
+   "changePct": 0.73,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 101.65,
-     "open": 104.6,
-     "high": 105.75,
-     "low": 104.2,
-     "volume": 12624000
-    },
     {
      "date": "2025-11-28",
      "close": 101.84,
@@ -50616,32 +50608,32 @@
      "high": 142.27,
      "low": 138.3,
      "volume": 12609400
+    },
+    {
+     "date": "2026-11-27",
+     "close": 141.32,
+     "open": 140.44,
+     "high": 142.04,
+     "low": 140.4,
+     "volume": 6113800
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.025,
+    "cmf20": -0.023,
     "obvTrend": "falling",
-    "obvVsAvgPct": -9.2,
-    "volRatio": 1.28,
+    "obvVsAvgPct": -3.7,
+    "volRatio": 0.64,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "WMT",
    "name": "Walmart",
-   "price": 131.94,
-   "change": -0.37,
-   "changePct": -0.28,
+   "price": 133.13,
+   "change": 1.19,
+   "changePct": 0.9,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 108.19,
-     "open": 107.2,
-     "high": 109.59,
-     "low": 107.17,
-     "volume": 17783300
-    },
     {
      "date": "2025-11-28",
      "close": 109.59,
@@ -52641,32 +52633,32 @@
      "high": 133.19,
      "low": 131.21,
      "volume": 23619900
+    },
+    {
+     "date": "2026-11-27",
+     "close": 133.13,
+     "open": 131.88,
+     "high": 133.16,
+     "low": 131.69,
+     "volume": 10879700
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.129,
+    "cmf20": 0.134,
     "obvTrend": "rising",
-    "obvVsAvgPct": 6.7,
-    "volRatio": 0.94,
+    "obvVsAvgPct": 8.7,
+    "volRatio": 0.44,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "BAC",
    "name": "Bank of America",
-   "price": 48.54,
-   "change": -0.02,
-   "changePct": -0.04,
+   "price": 49.07,
+   "change": 0.53,
+   "changePct": 1.09,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 51.88,
-     "open": 52.7,
-     "high": 53.25,
-     "low": 52.55,
-     "volume": 32045600
-    },
     {
      "date": "2025-11-28",
      "close": 52.53,
@@ -54666,32 +54658,32 @@
      "high": 48.73,
      "low": 46.94,
      "volume": 38285800
+    },
+    {
+     "date": "2026-11-27",
+     "close": 49.07,
+     "open": 49.24,
+     "high": 49.35,
+     "low": 48.93,
+     "volume": 19471500
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.24,
+    "cmf20": -0.211,
     "obvTrend": "falling",
-    "obvVsAvgPct": -27.4,
-    "volRatio": 1.04,
+    "obvVsAvgPct": -21.9,
+    "volRatio": 0.54,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "ORCL",
    "name": "Oracle",
-   "price": 103.88,
-   "change": -5.62,
-   "changePct": -5.13,
+   "price": 107.13,
+   "change": 3.25,
+   "changePct": 3.13,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 202.25,
-     "open": 209.5,
-     "high": 210.0,
-     "low": 202.24,
-     "volume": 26544100
-    },
     {
      "date": "2025-11-28",
      "close": 199.28,
@@ -56691,32 +56683,32 @@
      "high": 105.57,
      "low": 99.34,
      "volume": 38491500
+    },
+    {
+     "date": "2026-11-27",
+     "close": 107.13,
+     "open": 106.8,
+     "high": 107.54,
+     "low": 104.03,
+     "volume": 15508600
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.216,
+    "cmf20": -0.195,
     "obvTrend": "falling",
-    "obvVsAvgPct": -17.9,
-    "volRatio": 0.95,
+    "obvVsAvgPct": -14.2,
+    "volRatio": 0.39,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "ADBE",
    "name": "Adobe",
-   "price": 232.83,
-   "change": 0.75,
-   "changePct": 0.32,
+   "price": 234.79,
+   "change": 1.96,
+   "changePct": 0.84,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 317.52,
-     "open": 319.2,
-     "high": 321.67,
-     "low": 316.1,
-     "volume": 3025000
-    },
     {
      "date": "2025-11-28",
      "close": 320.13,
@@ -58716,32 +58708,32 @@
      "high": 236.8,
      "low": 227.71,
      "volume": 3752600
+    },
+    {
+     "date": "2026-11-27",
+     "close": 234.79,
+     "open": 232.85,
+     "high": 237.0,
+     "low": 232.66,
+     "volume": 1732500
     }
    ],
    "moneyFlow": {
-    "cmf20": -0.123,
+    "cmf20": -0.161,
     "obvTrend": "rising",
-    "obvVsAvgPct": 3.1,
-    "volRatio": 0.95,
+    "obvVsAvgPct": 8.4,
+    "volRatio": 0.45,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   },
   {
    "symbol": "QCOM",
    "name": "Qualcomm",
-   "price": 168.66,
-   "change": 3.7,
-   "changePct": 2.24,
+   "price": 179.27,
+   "change": 10.61,
+   "changePct": 6.29,
    "history": [
-    {
-     "date": "2025-11-26",
-     "close": 161.77,
-     "open": 164.12,
-     "high": 166.25,
-     "low": 163.15,
-     "volume": 7967700
-    },
     {
      "date": "2025-11-28",
      "close": 164.66,
@@ -60741,15 +60733,23 @@
      "high": 168.95,
      "low": 155.38,
      "volume": 14054400
+    },
+    {
+     "date": "2026-11-27",
+     "close": 179.27,
+     "open": 173.4,
+     "high": 180.4,
+     "low": 170.37,
+     "volume": 9767700
     }
    ],
    "moneyFlow": {
-    "cmf20": 0.096,
+    "cmf20": 0.095,
     "obvTrend": "rising",
-    "obvVsAvgPct": 2.2,
-    "volRatio": 0.9,
+    "obvVsAvgPct": 7.0,
+    "volRatio": 0.62,
     "unusualVolume": false,
-    "asOf": "2026-11-25"
+    "asOf": "2026-11-27"
    }
   }
  ]
