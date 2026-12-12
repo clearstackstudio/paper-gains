@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:39:32.360079+00:00",
+ "generated": "2026-12-12T22:39:31.447553+00:00",
  "disclaimer": "Delayed/indicative data for education only. Not financial advice.",
  "indices": [
   {
@@ -2015,7 +2015,7 @@
      "open": 7035.73,
      "high": 7124.74,
      "low": 7029.13,
-     "volume": 3638493000
+     "volume": 6409710000
     }
    ]
   },
@@ -4032,7 +4032,7 @@
      "open": 23358.51,
      "high": 23717.38,
      "low": 23278.07,
-     "volume": 9732739000
+     "volume": 10774480000
     }
    ]
   },
@@ -6049,7 +6049,7 @@
      "open": 48968.95,
      "high": 49501.76,
      "low": 48968.95,
-     "volume": 606975879
+     "volume": 606970000
     }
    ]
   }
