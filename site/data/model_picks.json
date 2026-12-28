@@ -1,6 +1,6 @@
 {
  "strategy": "Top-5 trailing 20-trading-day momentum: each week the model buys the 5 stocks with the best 20-trading-day return as of the previous Friday's close and holds them one week. Mechanical rule, no human override, no lookahead.",
- "generated": "2026-12-21T03:58:00.928938+00:00",
+ "generated": "2026-12-28T03:58:03.669374+00:00",
  "weeks": {
   "2025-W46": {
    "picks": [
@@ -581,6 +581,16 @@
     "V"
    ],
    "picked_at": "2026-12-18"
+  },
+  "2027-W01": {
+   "picks": [
+    "AVGO",
+    "META",
+    "AMD",
+    "ORCL",
+    "AMZN"
+   ],
+   "picked_at": "2026-12-24"
   }
  }
 }
