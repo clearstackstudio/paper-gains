@@ -505,17 +505,28 @@
    "expected_abs_pct": 0.53,
    "abs_ret_pct": 0.79,
    "wild": false
+  },
+  {
+   "date": "2026-12-28",
+   "predicted_for": "2026-12-25",
+   "prob": 0.0867,
+   "persist": 0.4542,
+   "vix": 0.2841,
+   "clim": 0.2426,
+   "expected_abs_pct": 0.29,
+   "abs_ret_pct": 0.22,
+   "wild": false
   }
  ],
  "prediction": {
-  "issued_after": "2026-12-24",
-  "for_date": "2026-12-25",
-  "prob": 0.0867,
-  "expected_abs_pct": 0.29,
+  "issued_after": "2026-12-28",
+  "for_date": "2026-12-29",
+  "prob": 0.136,
+  "expected_abs_pct": 0.41,
   "label": "Quiet day likely",
   "baselines": {
-   "persistence": 0.4542,
-   "vix": 0.2841,
+   "persistence": 0.44,
+   "vix": 0.3036,
    "climatology": 0.2426
   }
  },
@@ -617,17 +628,17 @@
   ]
  },
  "live_stats": {
-  "n": 46,
+  "n": 47,
   "wild_days": 20,
-  "brier_model": 0.24216,
-  "brier_persistence": 0.27325,
-  "brier_vix": 0.23477,
-  "brier_climatology": 0.28313,
-  "skill_vs_persistence": 0.1138
+  "brier_model": 0.23717,
+  "brier_persistence": 0.27183,
+  "brier_vix": 0.2315,
+  "brier_climatology": 0.27835,
+  "skill_vs_persistence": 0.1275
  },
- "data_asof": "2026-12-24",
- "vix_asof": "2026-12-24",
- "generated": "2026-12-25T17:39:52.331755-08:00",
+ "data_asof": "2026-12-28",
+ "vix_asof": "2026-12-28",
+ "generated": "2026-12-29T17:39:57.484509-08:00",
  "backtest": {
   "window": "2016-01-01 to 2026-10-09 (walk-forward, monthly refits)",
   "n": 2708,
